@@ -15,7 +15,7 @@ function TutorialPage({ onNavigate }: TutorialPageProps) {
         An eleven-minute tour of this site: logging in, reading, searching and listening to the Bible, the devotionals,
         the Celebrate Recovery lessons and guides, the lesson videos, testimonies and songs, the FAQ, the verse and
         devotional of the day and making your own verse cards, and your account: your picture, notes, lists of search
-        results, daily emails and texts, playlists, My cards, My scheduled tasks, Conversations and the Prayer Wall. Press
+        results, daily emails and texts, playlists, My cards, My schedule, Conversations and the Prayer Wall. Press
         play to start; the button at the bottom right shows it full screen, and CC turns the captions on or off.
       </p>
       <video
