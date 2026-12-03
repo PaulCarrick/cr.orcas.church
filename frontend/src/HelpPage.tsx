@@ -202,6 +202,20 @@ function HelpPage({ translations, onNavigate, hasMusic = false, hasMaps = false,
           caption="The account icon's menu, opened by pointing at the icon (or clicking it)."
         />
         <Screenshot
+          name="messages-banner"
+          width={1152}
+          height={640}
+          alt="Two messages from the site's administrators at the top of the Welcome page, a yellow warning and a green notification, with Show all and a close button"
+          caption="Messages from the administrators at the top of the Welcome page: each shows once; Show all lists them on My messages."
+        />
+        <Screenshot
+          name="my-messages"
+          width={1152}
+          height={700}
+          alt="My messages: every message from the administrators, newest first, each with its level"
+          caption="My messages, in the account menu: every message you were sent."
+        />
+        <Screenshot
           name="my-tasks"
           width={1152}
           height={1300}
@@ -219,7 +233,9 @@ function HelpPage({ translations, onNavigate, hasMusic = false, hasMaps = false,
           and press <em>Search</em>.
         </p>
         <p>
-          The results come in groups, with the first five of each and a count. Press <em>Show more verses</em> (or
+          The results come in sections (Bible verses, Commentaries, Devotionals, Other books, Christian media, Maps,
+          FAQ), each with its count. The Bible verses are open and the others closed: click a section&rsquo;s heading
+          to open or close it. An open section shows the first five; press <em>Show more verses</em> (or
           notes, readings, passages, songs, questions) to see the next ones; a song is found by its title, its author or its words, and <em>Play this song</em> opens it; an FAQ question is found by its own words, the site owner&rsquo;s note under it or its answer, and <em>Show the answer</em> opens it on the FAQ page. In the Bible group the search finds whole words, so
           &ldquo;again&rdquo; does not also find &ldquo;against&rdquo;. Each result has a link that opens it where it
           was found: <em>Read in the Bible</em>, <em>Read the note</em>, <em>Read this reading</em> or{' '}
@@ -249,7 +265,7 @@ function HelpPage({ translations, onNavigate, hasMusic = false, hasMaps = false,
         <Screenshot
           name="search-all"
           width={1152}
-          height={1700}
+          height={1330}
           alt="Search everything with results for love in the Bible and in the commentaries"
           caption="Search everything for “love”: the Bible verses first, then the commentary notes, each with a link to read it."
         />
@@ -260,6 +276,13 @@ function HelpPage({ translations, onNavigate, hasMusic = false, hasMaps = false,
           suggests Bible verses for that feeling, and the commentaries, devotionals, other books and songs nearest to it
           in meaning are listed as in Search everything.
         </p>
+        <Screenshot
+          name="how-are-you"
+          width={1152}
+          height={1330}
+          alt="How are you? with Hopeful chosen in the list under it in the menu: Bible verses on hope, and closed sections of commentaries, devotionals, other books and songs"
+          caption="How are you?: choose a feeling in the list under it in the menu, and the site finds verses, readings and songs for it."
+        />
       </section>
 
       <section id="help-read-bible" tabIndex={-1} className="help-section">
@@ -495,7 +518,8 @@ function HelpPage({ translations, onNavigate, hasMusic = false, hasMaps = false,
             from chapter to chapter, choose a verse to go to its note, or switch to another commentary at the same place
             to compare them. Each note has <em>Show in Context</em> and <em>Other Commentaries</em> links, and every
             Scripture reference in a note is a link to that verse. <em>All commentaries</em>, at the start of the
-            choosers, takes you back to the list.
+            choosers, takes you back to the list. A commentary with an audio book has <em>Play audio book</em> and a
+            player beside its <em>Read</em> button.
           </p>
           <Screenshot
             name="read-commentaries"
@@ -571,7 +595,9 @@ function HelpPage({ translations, onNavigate, hasMusic = false, hasMaps = false,
           <PageLink onNavigate={onNavigate} view="books">Read other books</PageLink> lists classic Christian books to read a chapter at a time,
           from Augustine and Aquinas to Bunyan, Wesley, Edwards, Chesterton and Tozer. Choose a part and a chapter and
           press <em>Read</em>. The reader works like the devotionals: scroll on through the chapters, follow the
-          Scripture references, and use <em>Notes</em> on any chapter. <em>All books</em> returns to the list.
+          Scripture references, and use <em>Notes</em> on any chapter. <em>All books</em> returns to the list. A book
+          with an audio book has <em>Play audio book</em> and a player beside its <em>Read</em> button: press play to
+          listen, and drag along the bar to skip ahead or back.
         </p>
         <p>
           Under the list of devotionals or of other books there may be books <em>On Kindle</em>. These are not kept on

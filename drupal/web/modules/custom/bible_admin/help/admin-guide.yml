@@ -17,9 +17,13 @@ sections:
     body: |
       <p>Everything is in the menu on the left, in alphabetical order. The pages of this site are Admin guide (this
       page), Backup and restore, Bibles, Christian music, Commentaries, Conversations and Prayer Wall, Devotionals,
-      External sites, FAQ notes, FAQ questions, Groups, Maps, Other books, Scheduled tasks, Signatures, Site settings, Site users, Tasks and Verse a day pictures. The others (Content,
+      External sites, FAQ notes, FAQ questions, Groups, Maps, Other books, Scheduled tasks, Signatures, Site settings, Site users, Tasks, Verse a day pictures and Voicemail. The others (Content,
       Structure, Appearance and so on) belong to Drupal itself and are rarely needed.</p>
       <figure><img data-guide="admin-menu" alt="The Administration page: the menu on the left in alphabetical order, starting with Admin guide, and the same list in the middle with a line about each page"><figcaption>The menu, and the Administration page that lists the same pages.</figcaption></figure>
+      <p><strong>Finding something in a long list.</strong> The lists of Christian music, Maps, Other books (with its
+      Kindle books), Scheduled tasks and Verse a day pictures have a box above them: type part of a name, title,
+      author or person and the list keeps only the rows with all your words as you type (<em>Show all</em> clears it).
+      Site users has its own search. Many lists also sort when you click a column's heading (again to reverse it).</p>
       <p><strong>Who sees what</strong> depends on the roles of your Drupal account (People, then Edit beside a name, then Roles):</p>
       <ul>
         <li><strong>Administrator</strong>: everything, Drupal included.</li>
@@ -91,6 +95,12 @@ sections:
       it an id, a name, the author and where it came from, and for a devotional whether it is <em>daily</em> or <em>by
       chapter</em>. The next page shows a <strong>preview</strong>; confirm to import it. It stays hidden until you
       publish it. Only upload text that is in the public domain or that you have permission to publish.</p>
+      <p><strong>Audio books</strong> (Other books and Commentaries): the Upload form has <em>Audio book
+      (optional)</em>, an MP3 or WAV read aloud from the text, kept with it when you confirm the import. On the site the
+      book's or commentary's card then has <em>Play audio book</em> and a player beside its <em>Read</em> button. On
+      its <strong>Edit</strong> page you can add one later, replace it, or tick <em>Remove the audio book when I
+      save</em>. The list marks each one that has an audio book (🎧). A large file takes a while to send: a spinner
+      shows how much has gone, so keep the page open.</p>
       <figure><img data-guide="library-upload" alt="Upload a devotional: the file format explained, the PDF, Word and ebook notes, and the file field"><figcaption>Upload a devotional. The two boxes at the top explain the file formats.</figcaption></figure>
       <figure><img data-guide="library-edit" alt="Edit the details of a book: name, author, source, credit and keywords"><figcaption>Edit the details, without uploading the text again.</figcaption></figure>
 
@@ -205,6 +215,7 @@ sections:
       <em>Add them to a group</em> link; it is also <em>Add to groups</em> in each account's Operations on Site
       users. It lists your groups (all of them for those who administer groups), says which they are in already,
       and adds them to the ones you tick.</p>
+      <figure><img data-guide="add-to-groups" alt="Add to groups: the account's name, the groups it is already in, and checkboxes of the other groups"><figcaption>Add to groups: tick the groups to add them to.</figcaption></figure>
       <p>In the members list, the <strong>name</strong> of someone with an account opens their entry on Site users
       (only for those who may use Site users; a Group leader sees the name only). Click a member's <strong>email
       address</strong> to write to that person alone: a box opens with a <strong>Subject</strong> (it starts as "A
@@ -228,6 +239,8 @@ sections:
       group deletes their notes there. <strong>Member notes</strong> (a button beside Add a member on the group's page)
       lists the notes on all of this group's members on one page, person by person, each note with when and who
       wrote it.</p>
+      <figure><img data-guide="member-notes" alt="Notes on Ruth Example: a box for a new note, Save note, and two earlier notes with their date, time and author"><figcaption>The Notes box: each note is added at the top with the date and your name.</figcaption></figure>
+      <figure><img data-guide="group-member-notes" alt="Member notes of a group: each member with notes, and their notes with when and who wrote them"><figcaption>Member notes: every note on the group's members on one page.</figcaption></figure>
       <p><strong>Closed accounts</strong> are left out of the members list, the counts, sends and notices, the
       scheduled tasks lists, Message a day, the sign-up sheet and Member notes; they still show on Site users.
       Nothing is deleted: reopening the account on Site users brings them back everywhere.</p>
@@ -250,6 +263,7 @@ sections:
       the Welcome page the next time they open the site while logged in, and on their My messages page. Members
       without an account, closed accounts and those who stopped the group's messages do not get it; the page says
       how many. The Sent table lists it as a Notice, with how many it was left for.</p>
+      <figure><img data-guide="group-notice" alt="Send a notice: who it goes to, the level (Warning chosen), the notice in the editor, Save and Cancel"><figcaption>Send a notice: a message on the site for every member with an account.</figcaption></figure>
       <ul>
         <li><strong>Send a message</strong>: a subject and your words, written in the editor (headings, bold,
         italic, underline, strikethrough, a font, size, text colour and highlight, links, lists and quotations), which
@@ -368,6 +382,7 @@ sections:
       <strong>Hang up</strong> appear during the call, with how long it has lasted. Keep the box open: closing it hangs
       up. If they have not saved the site's number in their contacts, their phone may answer first and ask who is
       calling; just say who you are.</p>
+      <figure><img data-guide="call-box" alt="Call Ruth Example: Talk now, the notes on her in this group, and a message for the computer to read"><figcaption>The Call box of a group member: talk yourself, write notes while you talk, or have the computer read a message.</figcaption></figure>
       <p>A person is called at any US or Canadian phone on their account (their texting number, else the one they log in
       with, else the phone on the account), whether or not they chose texts. A group contact is called at the phone typed
       for them. Closed accounts are never called. Each call costs a little, and the site's daily spending limit in
@@ -390,6 +405,7 @@ sections:
       how long and when, with a link to the page, never the recording. Recordings are kept only on the site's server (Telnyx's copy is deleted) and are in the
       Backup's Files part. The voice number and the Telnyx voice application are set under <em>Telnyx voice calls</em> on Site
       settings.</p>
+      <figure><img data-guide="voicemail" alt="Voicemail: who is emailed about new messages, and a message from Ruth Example with its length, a player, Call back and Delete"><figcaption>The Voicemail page.</figcaption></figure>
 
   - id: faq-questions
     title: FAQ questions
@@ -614,7 +630,9 @@ sections:
       <p><strong>Closed accounts.</strong> A member can close their own account on My account (<em>Close my
       account</em>, with their password). Nothing is deleted, but it can no longer log in, and after one email saying
       it was closed the site sends it no more emails or texts (no devotionals, verse a day, prayer list, replies or
-      group messages; in a group it shows "Nothing: they closed their account"). The list shows "(closed)" after its
+      group messages). It also disappears from every other list of the admin pages (groups and their counts, sends,
+      notices and member notes, scheduled tasks and their report, Message a day and the sign-up sheet), though nothing
+      is deleted: reopening it brings it back everywhere. Here on Site users the list shows "(closed)" after its
       address. To reopen it, edit it and untick <em>Account closed</em>; to remove it with everything in it, use
       <strong>Delete</strong>. Ticking <em>Account closed</em> yourself closes an account without any email.</p>
       <p><strong>Message user.</strong> In an account's Operations, <em>Message user</em> opens a box: choose the
@@ -623,6 +641,7 @@ sections:
       the next time they open it while logged in; it is then counted as read and not shown in the banner again, but
       it stays on their <em>My messages</em> page (the banner's <em>Show all</em>, or their account menu). Nothing is
       emailed or texted.</p>
+      <figure><img data-guide="site-user-message" alt="Message user: the level (Important chosen), the message in the editor, Save and Cancel"><figcaption>Message user: the member sees it at the top of the Welcome page.</figcaption></figure>
       <p><strong>Emails about new accounts.</strong> At the top of the page, <em>Email about new accounts</em>
       chooses who is emailed each time an account is added, whether a visitor set it up or an administrator added it
       here: hold Cmd (on a Mac) or Ctrl and click to choose more than one, then <strong>Save</strong>. Only people who
@@ -640,12 +659,17 @@ sections:
     permissions: ['administer bibles', 'administer site settings']
     body: |
       <p>The options of the public site, on one screen; <em>Save configuration</em> at the bottom. A Bible
-      administrator sees only the verse-window numbers.</p>
+      administrator sees only the verse-window numbers. Each section starts closed when something in it is filled in
+      and open when it is empty: click its title to open it. A section with a mistake in it opens by itself when you
+      save.</p>
       <figure><img data-guide="site-settings-1" alt="The site: title, copyright line, header emblem and browser-tab icon"><figcaption><em>The site</em>: the title (top of every page), the copyright line (the footer), and the two icons.</figcaption></figure>
       <p><strong>The site</strong>: the <em>Title</em> beside the emblem at the top of every page, the
       <em>Copyright</em> line at the foot, the <em>Welcome paragraph</em> (the opening words of the Welcome page,
       in the editor, so it can have links and formatting), <em>Login required</em>, <em>Check posts with AI</em>, and the <em>Header emblem</em> and <em>Browser-tab icon</em>: upload a
       picture to replace one, or <em>Go back to the site's own icon</em>.</p>
+      <p><strong>Disclaimers</strong>: three boxes, for the Commentaries, Other books and Christian media (songs)
+      pages. Write one in the editor and it is shown at the foot of those pages (reading and searching them); leave a
+      box empty and nothing is shown there.</p>
       <p><strong>Login required</strong> (off unless ticked): visitors who are not logged in see only the log-in and
       password pages, and nothing else on the site works for them. The <em>Set up account</em> links are gone and
       visitors cannot set up their own accounts: add people on <em>Site users</em> (Add site user). The log-in page
@@ -659,10 +683,12 @@ sections:
       unchecked, so the boards keep working.</p>
       <figure><img data-guide="site-settings-4" alt="Show in Context: verses before and after"><figcaption><em>Show in Context</em>: how many verses before and after.</figcaption></figure>
       <figure><img data-guide="site-settings-5" alt="Related Verses: how many to show"><figcaption><em>Related Verses</em>: how many cross references to list.</figcaption></figure>
-      <p><strong>YouVersion (Bible.com) Platform</strong>: the App Key of your app on platform.youversion.com. Nothing
-      on the site uses it yet; it is there so YouVersion's Bibles and features can be added. It is not secret
-      (YouVersion's tools send it from visitors' browsers). Each Bible you want must also be licensed for the app on
-      that site.</p>
+      <p><strong>YouVersion (Bible.com) Platform</strong>: the App Key of your app on platform.youversion.com. With it,
+      the Bibles licensed to your app there (the NIV, NASB, Amplified and others) are offered in the site's Bible
+      reader, under <em>From YouVersion</em>, two chapters at a time, with each Bible's copyright notice in a bar at
+      the foot of the screen. Bibles the site holds itself are not offered twice. The key is not secret (YouVersion's
+      tools send it from visitors' browsers). To add or remove a Bible, license it for the app (or stop) on
+      platform.youversion.com; the reader follows within an hour.</p>
       <p><strong>Email server</strong>: what the site sends its email through (the contact form, account links, the
       daily emails, group messages): the server, port, user name and password, and the contact form's addresses and
       subject. The password is never shown: leave it empty to keep it, or type a new one.</p>
