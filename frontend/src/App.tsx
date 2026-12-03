@@ -411,6 +411,7 @@ function App() {
   const navGroups: NavGroup[] = [
     {
       entries: [
+        { view: 'welcome', label: 'Welcome' },
         {
           view: 'howAreYou',
           label: 'How are you?',
@@ -437,7 +438,6 @@ function App() {
             </label>
           ),
         },
-        { view: 'welcome', label: 'Welcome' },
         { view: 'searchAll', label: 'Search everything' },
       ],
     },
