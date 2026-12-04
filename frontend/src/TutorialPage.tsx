@@ -4,7 +4,7 @@ interface TutorialPageProps {
   onNavigate: (view: View) => void
 }
 
-// This site's own narrated tour (remade 2026-11-30 for cr.orcas.church, about eleven and a half minutes: freestudy.bible has its
+// This site's own narrated tour (remade 2026-12-04 for cr.orcas.church, about fifteen and a half minutes: freestudy.bible has its
 // own). The video file is too large for git: it lives in public/tutorial/ on the server only (see "Tutorial video" in
 // CLAUDE.md). The poster and captions are committed.
 function TutorialPage({ onNavigate }: TutorialPageProps) {
@@ -12,10 +12,11 @@ function TutorialPage({ onNavigate }: TutorialPageProps) {
     <div className="welcome tutorial-page">
       <h1>Tutorial video</h1>
       <p>
-        An eleven-minute tour of this site: logging in, reading, searching and listening to the Bible, the devotionals,
-        the Celebrate Recovery lessons and guides, the lesson videos, testimonies and songs, the FAQ, the verse and
-        devotional of the day and making your own verse cards, and your account: your picture, notes, lists of search
-        results, daily emails and texts, playlists, My cards, My schedule, Conversations and the Prayer Wall. Press
+        A fifteen-minute tour of this site: logging in, the help chat, reading, searching and listening to the Bible,
+        the devotionals and their search, the Celebrate Recovery lessons and guides, the lesson videos, testimonies and
+        songs, the FAQ, the verse and devotional of the day and making your own verse cards, Connect and Find a church,
+        and your account: your picture, notes, lists of search results, daily emails and texts, playlists, My cards, My
+        schedule, Appointments, Conversations and the Prayer Wall. Press
         play to start; the button at the bottom right shows it full screen, and CC turns the captions on or off.
       </p>
       <video
