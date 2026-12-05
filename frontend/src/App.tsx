@@ -1,4 +1,5 @@
 import { useFullScreenGuard } from './fullScreen'
+import { readPlanningCenterResult } from './planningCenterLogin'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import {
@@ -115,6 +116,8 @@ function App() {
   // Never leave the site locked behind an invisible full-screen layer (fullScreen.ts).
   useFullScreenGuard()
   const [emailLink] = useState(readEmailLink)
+  // Back from Planning Center's sign-in (Log in with Planning Center): its result, read before the address is tidied.
+  const [planningCenterResult] = useState(readPlanningCenterResult)
   // An address such as /?read=BSB&book=62&chapter=4&verse=1 (the FAQ's verse links, opened in a new tab).
   const [verseLink] = useState(() => readVerseAddress(window.location.search))
   // An address such as /faq?question=... (a link to another answer in a note from the site owner, opened in a
@@ -652,6 +655,8 @@ function App() {
                     onNavigate={navigate}
                     isLoginRequired
                     siteTitle={siteSettings.title}
+                    offersPlanningCenter={siteSettings.planning_center_login === true}
+                    planningCenterResult={planningCenterResult}
                   />
                 )}
               </main>
@@ -777,6 +782,8 @@ function App() {
                   }}
                   onNavigate={navigate}
                   books={books}
+                  offersPlanningCenter={siteSettings.planning_center_login === true}
+                  planningCenterResult={planningCenterResult}
                 />
               )}
               {activeView === 'help' && <HelpPage translations={translations} onNavigate={navigate} hasMusic={songs.length > 0} hasMaps={maps.length > 0} hasCommentaries={commentaries.length > 0} loginRequired={siteSettings.login_required === true} hasChurchFinder={offersChurchFinder} hasApostlesCreed={otherBooks.some((book) => book.id === 'apostles-creed')} siteTitle={siteSettings.title} />}
@@ -814,6 +821,8 @@ function App() {
                     setUser(null)
                   }}
                   books={books}
+                  offersPlanningCenter={siteSettings.planning_center_login === true}
+                  planningCenterResult={planningCenterResult}
                 />
               )}
               {activeView === 'copyright' && (
