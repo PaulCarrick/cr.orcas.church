@@ -26,6 +26,12 @@ const outsideServices: { service: string; whatIsSent: ReactNode; when: string }[
     when: 'On every page of the site',
   },
   {
+    service: 'Google Analytics',
+    whatIsSent:
+      'Which pages you visit (without the rest of the address, so no links from our emails or search words), whether you came from one of our ads, and that the church finder showed a list (never the place you typed), with Google’s cookies',
+    when: 'On every page of freestudy.bible',
+  },
+  {
     service: 'API.Bible',
     whatIsSent:
       'A report that a licensed Bible passage was shown, with a random number kept in your browser that does not identify you',
@@ -64,7 +70,7 @@ function PrivacyPage({ onNavigate }: PrivacyPageProps) {
   return (
     <div className="welcome privacy-page">
       <h1>Privacy and security</h1>
-      <p className="privacy-updated">Last updated: December 5, 2026</p>
+      <p className="privacy-updated">Last updated: December 9, 2026</p>
       <p>
         Bible and Beyond is a non-commercial website. This page explains what we collect, who can see it, and what
         we send to other services.
