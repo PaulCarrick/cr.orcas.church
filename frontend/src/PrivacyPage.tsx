@@ -75,7 +75,7 @@ function PrivacyPage({ onNavigate }: PrivacyPageProps) {
   return (
     <div className="welcome privacy-page">
       <h1>Privacy and security</h1>
-      <p className="privacy-updated">Last updated: December 22, 2026</p>
+      <p className="privacy-updated">Last updated: December 28, 2026</p>
       <p>
         Bible and Beyond is a non-commercial website. This page explains what we collect, who can see it, and what
         we send to other services.
@@ -155,7 +155,8 @@ function PrivacyPage({ onNavigate }: PrivacyPageProps) {
         <li>
           <strong>Messages to you.</strong> When the site&rsquo;s administrators send you a message, it is kept with your
           account, with who sent it and when you first saw it; you see them in the banner and on My messages. They are
-          not emailed or texted.
+          not emailed or texted. Notices of your own appointments and scheduled tasks for the day show there too; only
+          which of them you have seen is kept, for a day or two.
         </li>
         <li>
           <strong>Forms you send in.</strong> A form you fill in on My forms, or download there while
