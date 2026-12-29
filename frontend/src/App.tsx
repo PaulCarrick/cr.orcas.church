@@ -30,6 +30,7 @@ import MyListsPage from './MyListsPage'
 import MyCardsPage from './MyCardsPage'
 import MyTasksPage from './MyTasksPage'
 import MyFormsPage from './MyFormsPage'
+import MyGroupsPage from './MyGroupsPage'
 import TeamSongsPage from './TeamSongsPage'
 import SiteHelpChat from './SiteHelpChat'
 import AppointmentsPage, { INVITATION_FOCUS_KEY } from './AppointmentsPage'
@@ -688,6 +689,7 @@ function App() {
           hasForms={hasMyForms}
           onShowTeamSongs={() => navigate('teamSongs')}
           onShowTasks={() => navigate('tasks')}
+          onShowMyGroups={() => navigate('myGroups')}
           onShowAppointments={() => navigate('appointments')}
           onShowMessages={() => navigate('messages')}
           onShowAccount={() => navigate('account')}
@@ -857,6 +859,7 @@ function App() {
                 navigate('planSongs')
               }} />}
               {activeView === 'forms' && <MyFormsPage key={`forms-${user?.id ?? 'logged-out'}`} onNavigate={navigate} />}
+              {activeView === 'myGroups' && <MyGroupsPage key={`my-groups-${user?.id ?? 'logged-out'}`} />}
               {activeView === 'teamSongs' && <TeamSongsPage key={`team-songs-${user?.id ?? 'logged-out'}`} />}
               {activeView === 'planSongs' && (planSongsId ? (
                 <TeamSongsPage key={`plan-songs-${user?.id ?? 'logged-out'}-${planSongsId}`} planId={planSongsId} onBack={() => navigate('tasks')} />
